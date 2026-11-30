@@ -1,10 +1,10 @@
 {
-  "version": "1.0.7",
-  "build": 8,
-  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.7.exe",
-  "sha256": "e484f0ff080d5fefd48dc81c44925d86e208466ee940c1afec963a39cabb7cf2",
+  "version": "1.0.8",
+  "build": 9,
+  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.8.exe",
+  "sha256": "20635496ac4ab71d1856df0fb9eceaffa7ba1df12702a3e4322ac8e2ee25e926",
   "notes": {
-    "tr": "• Lisans Sözleşmesi MukoStok'a göre yenilendi: lisans anahtarı, etkinleştirme, bilgisayar değişikliği ve kişisel verilerin korunması maddeleri eklendi.\n• Açık kaynak lisansları listesine kurulum programının bileşenleri de eklendi.",
-    "en": "• The License Agreement was revised for MukoStok: clauses on the license key, activation, moving to another computer and personal data protection were added.\n• The open source license list now also includes the installer's components."
+    "tr": "• Lisans uyarısı çıktığında arayüzün kayması düzeltildi.\n• Lisans artık her açılışta ve program açıkken birkaç saatte bir otomatik doğrulanır; iptal edilen lisans program yeniden açılınca da kilitli kalır.\n• Süreli lisans desteği: 6 ay, 1 yıl gibi süreli lisanslarda bitiş tarihi Ayarlar'da görünür, bitişe 15 gün kala uyarı verilir.\n• Yeni sürüm olduğunda ana ekranın üstünde \"Yeni sürüm mevcut\" şeridi görünür.",
+    "en": "• Fixed the interface shifting when a license warning is shown.\n• The license is now verified automatically at every startup and every few hours while the program is open; a revoked license stays locked after restarting.\n• Fixed-term licenses: for licenses such as 6 months or 1 year, the end date is shown in Settings and a warning appears 15 days before it ends.\n• When a new version is available, a \"New version available\" bar appears at the top of the main screen."
   }
 }
