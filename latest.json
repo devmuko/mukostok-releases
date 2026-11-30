@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "build": 5,
-  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.4.exe",
-  "sha256": "697eff85fee34b0c6998afe6f7bc3cb793464c28b786cb2cb48182a05acb97c3",
+  "version": "1.0.5",
+  "build": 6,
+  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.5.exe",
+  "sha256": "46b2ee33195b9f69cf734a61dfbd14e9ec73668ba774193ad5d12ee0180c69da",
   "notes": {
-    "tr": "• A4 yaprak etiket: Etiketler ofis yazıcısında hazır A4 etiket yapraklarına basılabilir; yarım yaprak kaldığı yerden devam eder.\n• Doğrudan fiş yazdırma (ESC/POS): Sürücüsü olmayan fiş yazıcıları, ağ (IP) ve seri port (COM) yazıcıları desteklenir; kâğıt kesme ve para çekmecesi açma eklendi.\n• Logo seçerken programın kapanması sorunu giderildi.\n• Dosya pencereleri ve yazdırma sırasında arayüz artık donmaz.",
-    "en": "• A4 label sheets: Labels can be printed on standard A4 label sheets with an office printer; partly used sheets continue where they left off.\n• Direct receipt printing (ESC/POS): Receipt printers without a driver, network (IP) and serial (COM) printers are supported; paper cut and cash drawer opening were added.\n• Fixed the program closing while choosing a logo.\n• The interface no longer freezes during file dialogs and printing."
+    "tr": "• Logo seçerken alınan \"İşlem tamamlanamadı\" hatası giderildi. Logo artık programın kendi dosya seçicisiyle seçilir; PNG, JPG, BMP, GIF ve WEBP desteklenir.\n• Program açık kaldığında da yeni sürümler 4 saatte bir denetlenir.\n• Lisans Sözleşmesi'ndeki iletişim adresi düzeltildi.",
+    "en": "• Fixed the \"The operation could not be completed\" error when choosing a logo. The logo is now chosen with the program's own file picker; PNG, JPG, BMP, GIF and WEBP are supported.\n• New versions are also checked every 4 hours while the program stays open.\n• Corrected the contact address in the License Agreement."
   }
 }
