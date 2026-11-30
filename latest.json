@@ -1,10 +1,10 @@
 {
-  "version": "1.0.8",
-  "build": 9,
-  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.8.exe",
-  "sha256": "20635496ac4ab71d1856df0fb9eceaffa7ba1df12702a3e4322ac8e2ee25e926",
+  "version": "1.0.9",
+  "build": 10,
+  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.9.exe",
+  "sha256": "db323ecdba3a613a2237bfa5466ae4f2489b96e1a9c8159e12d218ddb9ca36d2",
   "notes": {
-    "tr": "• Lisans uyarısı çıktığında arayüzün kayması düzeltildi.\n• Lisans artık her açılışta ve program açıkken birkaç saatte bir otomatik doğrulanır; iptal edilen lisans program yeniden açılınca da kilitli kalır.\n• Süreli lisans desteği: 6 ay, 1 yıl gibi süreli lisanslarda bitiş tarihi Ayarlar'da görünür, bitişe 15 gün kala uyarı verilir.\n• Yeni sürüm olduğunda ana ekranın üstünde \"Yeni sürüm mevcut\" şeridi görünür.",
-    "en": "• Fixed the interface shifting when a license warning is shown.\n• The license is now verified automatically at every startup and every few hours while the program is open; a revoked license stays locked after restarting.\n• Fixed-term licenses: for licenses such as 6 months or 1 year, the end date is shown in Settings and a warning appears 15 days before it ends.\n• When a new version is available, a \"New version available\" bar appears at the top of the main screen."
+    "tr": "• Lisans iptal edildiğinde veya süresi dolduğunda programdan yeni lisans anahtarı girilebilir (üstteki şerit ya da Ayarlar → Lisans).\n• Ayarlarda yazıcı, kâğıt, dil gibi seçimler yapılırken sayfa artık en üste kaymıyor.\n• \"Şimdi Doğrula\" sonucu her durumda bildiriliyor.",
+    "en": "• When the license is revoked or expired, a new license key can be entered in the program (the top bar or Settings → License).\n• The Settings page no longer jumps to the top when choosing a printer, paper, language and similar options.\n• The result of \"Verify now\" is always reported."
   }
 }
