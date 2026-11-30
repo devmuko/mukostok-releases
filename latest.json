@@ -1,10 +1,10 @@
 {
-  "version": "1.1.2",
-  "build": 13,
-  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.1.2.exe",
-  "sha256": "a7d9461802cebc4936503e201b16a841494a6dabacacfb4fe31edb35bff67812",
+  "version": "1.1.3",
+  "build": 14,
+  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.1.3.exe",
+  "sha256": "226364838324edd443fae0aebfddc8bc949fa78ba6132a2c78d5199ececcfdbb",
   "notes": {
-    "tr": "• Etiket: yüksek fiyatlar barkodun üstüne binmiyor; fiyat sığmazsa küçülür ya da kendi satırına geçer. Küçük etiketlerde barkod numarası artık kesilmiyor.\n• Satış ekranı: küçük pencerede sağdaki özet ve ödeme kartları üst üste binmiyor, sütun kaydırılabiliyor; çok büyük toplamlar sığıyor.\n• Ürün girişi: dar pencerede alanlar düzenli diziliyor, kayıtlı ürün önerileri okunur genişlikte.\n• Stok hareketleri ve ayarlardaki düğmelerde taşmalar düzeltildi.",
-    "en": "• Labels: high prices no longer overlap the barcode; the price shrinks or moves to its own line if needed. The barcode number is no longer cut off on small labels.\n• Sales screen: in a small window the summary and payment cards no longer overlap and the column can be scrolled; very large totals fit.\n• Product entry: fields are arranged neatly in narrow windows and product suggestions are readable.\n• Fixed overflowing buttons in stock movements and settings."
+    "tr": "• İade düğmesine art arda basılınca birden fazla iade oluşması engellendi.\n• Veri dosyası bozulursa (elektrik kesintisi vb.) program en son yedeği otomatik geri yükler; bozuk dosya silinmez.\n• Arama Türkçe harflere duyarlı değil: ÇANTA / çanta / canta birbirini bulur.\n• Tutar ve adet için üst sınır; 1.234,56 ve 1,234.56 doğru okunur.\n• Excel'e aktarmada barkodlar bozulmuyor; dosya açıksa anlaşılır uyarı.\n• Kaydedilmemiş değişiklikle pencere kapatılırken onay sorulur.\n• Disk dolu, salt okunur klasör ve lisans sunucusu hatalarında anlaşılır mesajlar.",
+    "en": "• Prevented multiple returns when the return button is pressed repeatedly.\n• If the data file gets damaged (power cut etc.), the latest backup is restored automatically; the damaged file is kept.\n• Search ignores Turkish letter differences.\n• Upper limits for amounts and quantities; 1.234,56 and 1,234.56 are read correctly.\n• Barcodes stay intact in Excel export; clear warning if the file is open.\n• Confirmation when closing a window with unsaved changes.\n• Clear messages for disk full, read-only folder and license server errors."
   }
 }
