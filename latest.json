@@ -1,0 +1,10 @@
+{
+  "version": "1.0.3",
+  "build": 4,
+  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.3.exe",
+  "sha256": "a7ef74ea040134fa09216b53dbd4d0d938ab1a84ee0b2b284a2b8a3090482a72",
+  "notes": {
+    "tr": "• Fiş yazdırma: Satış tamamlanınca fiş otomatik yazdırılır. 58 mm ve 80 mm fiş yazıcıları ile 100 × 150 etiket kâğıdı desteklenir (Ayarlar → Fiş).\n• Geçmiş satışlardan fiş yeniden yazdırılabilir; iadelerde iade fişi çıkar.\n• Uygulama içi güncelleme: Yeni sürümler program içinden indirilip kurulur.",
+    "en": "• Receipt printing: A receipt is printed automatically when a sale is completed. 58 mm and 80 mm receipt printers and 100 × 150 label paper are supported (Settings → Receipt).\n• Receipts can be reprinted from past sales; returns print a return receipt.\n• In-app updates: New versions are downloaded and installed from within the program."
+  }
+}
