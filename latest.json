@@ -1,10 +1,10 @@
 {
-  "version": "1.0.9",
-  "build": 10,
-  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.9.exe",
-  "sha256": "db323ecdba3a613a2237bfa5466ae4f2489b96e1a9c8159e12d218ddb9ca36d2",
+  "version": "1.1.0",
+  "build": 11,
+  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.1.0.exe",
+  "sha256": "edf794dae7ccde8d559fe0eb3253a971af106463b17360c8efab1ea30e5622f2",
   "notes": {
-    "tr": "• Lisans iptal edildiğinde veya süresi dolduğunda programdan yeni lisans anahtarı girilebilir (üstteki şerit ya da Ayarlar → Lisans).\n• Ayarlarda yazıcı, kâğıt, dil gibi seçimler yapılırken sayfa artık en üste kaymıyor.\n• \"Şimdi Doğrula\" sonucu her durumda bildiriliyor.",
-    "en": "• When the license is revoked or expired, a new license key can be entered in the program (the top bar or Settings → License).\n• The Settings page no longer jumps to the top when choosing a printer, paper, language and similar options.\n• The result of \"Verify now\" is always reported."
+    "tr": "• Sesler eklendi: barkod okutulunca kısa bip, ürün bulunamaz ya da stok yetmezse uyarı sesi, satış tamamlanınca kasa sesi, etiket ve fiş yazdırılınca onay sesi, hatalarda hata sesi.\n• Ayarlar → Sesler bölümünden sesler kapatılabilir, ses seviyesi ayarlanabilir ve her ses dinlenebilir.",
+    "en": "• Sounds added: a short beep when a barcode is scanned, a warning when a product is not found or stock is insufficient, a till sound when a sale is completed, a confirmation when labels and receipts are printed, and an error sound on errors.\n• Sounds can be turned off, the volume adjusted and each sound previewed in Settings → Sounds."
   }
 }
