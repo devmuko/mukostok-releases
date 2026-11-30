@@ -1,10 +1,10 @@
 {
-  "version": "1.0.6",
-  "build": 7,
-  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.6.exe",
-  "sha256": "f75bb7d65317893e212d3c556021ebee745a11ed4263319ee749432058cbbf81",
+  "version": "1.0.7",
+  "build": 8,
+  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.0.7.exe",
+  "sha256": "e484f0ff080d5fefd48dc81c44925d86e208466ee940c1afec963a39cabb7cf2",
   "notes": {
-    "tr": "• Güncelleme arka planda indirilir ve ilerleme yüzdesi gösterilir; indirme sırasında program donmaz.\n• Kurulum başlayınca MukoStok kendiliğinden kapanır; kurulum ekranında Güncelle düğmesine basmanız yeterlidir.\n• Logo seçerken alınan hata giderildi; PNG, JPG, BMP, GIF ve WEBP desteklenir.\n• Program açık kaldığında da yeni sürümler 4 saatte bir denetlenir.",
-    "en": "• Updates are downloaded in the background with a progress percentage; the program no longer freezes while downloading.\n• MukoStok closes by itself when the installer starts; you only need to click Update on the installer screen.\n• Fixed the error when choosing a logo; PNG, JPG, BMP, GIF and WEBP are supported.\n• New versions are also checked every 4 hours while the program stays open."
+    "tr": "• Lisans Sözleşmesi MukoStok'a göre yenilendi: lisans anahtarı, etkinleştirme, bilgisayar değişikliği ve kişisel verilerin korunması maddeleri eklendi.\n• Açık kaynak lisansları listesine kurulum programının bileşenleri de eklendi.",
+    "en": "• The License Agreement was revised for MukoStok: clauses on the license key, activation, moving to another computer and personal data protection were added.\n• The open source license list now also includes the installer's components."
   }
 }
