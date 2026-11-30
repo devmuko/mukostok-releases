@@ -1,10 +1,10 @@
 {
-  "version": "1.1.1",
-  "build": 12,
-  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.1.1.exe",
-  "sha256": "ef6d3b8d681656cb9b95c8d1768964e47f871b26fe3616338fc335bfe12b05d8",
+  "version": "1.1.2",
+  "build": 13,
+  "url": "https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.1.2.exe",
+  "sha256": "a7d9461802cebc4936503e201b16a841494a6dabacacfb4fe31edb35bff67812",
   "notes": {
-    "tr": "• Pencere küçültüldüğünde satış ekranındaki ürün listesinin sıkışması düzeltildi; liste pencere genişliğine göre düzenini değiştirir.\n• Sesler daha yüksek ve belirgin: okutmada barkod okuyucu bipi, satışta kasa sesi, yazdırmada iki kısa bip, uyarıda üç kısa bip, hatada kalın uyarı sesi.",
-    "en": "• Fixed the product list on the sales screen being squeezed in a smaller window; the list now adapts its layout to the window width.\n• Sounds are louder and more distinct: a scanner beep when scanning, a till sound on sale, two short beeps when printing, three short beeps for warnings and a low buzz for errors."
+    "tr": "• Etiket: yüksek fiyatlar barkodun üstüne binmiyor; fiyat sığmazsa küçülür ya da kendi satırına geçer. Küçük etiketlerde barkod numarası artık kesilmiyor.\n• Satış ekranı: küçük pencerede sağdaki özet ve ödeme kartları üst üste binmiyor, sütun kaydırılabiliyor; çok büyük toplamlar sığıyor.\n• Ürün girişi: dar pencerede alanlar düzenli diziliyor, kayıtlı ürün önerileri okunur genişlikte.\n• Stok hareketleri ve ayarlardaki düğmelerde taşmalar düzeltildi.",
+    "en": "• Labels: high prices no longer overlap the barcode; the price shrinks or moves to its own line if needed. The barcode number is no longer cut off on small labels.\n• Sales screen: in a small window the summary and payment cards no longer overlap and the column can be scrolled; very large totals fit.\n• Product entry: fields are arranged neatly in narrow windows and product suggestions are readable.\n• Fixed overflowing buttons in stock movements and settings."
   }
 }

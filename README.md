@@ -2,12 +2,12 @@
 
 Mağaza ve Etiket Yönetimi — Dev. MUKO
 
-**[Kurulum dosyasını indir (1.1.1)](https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.1.1.exe)**
+**[Kurulum dosyasını indir (1.1.2)](https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.1.2.exe)**
 
 Programı kullanmak için size verilen lisans anahtarı gerekir.
 
 ---
 
-Store and Label Management. **[Download the installer (1.1.1)](https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.1.1.exe)** — a license key is required.
+Store and Label Management. **[Download the installer (1.1.2)](https://github.com/devmuko/mukostok-releases/raw/main/indir/MukoStok-Kurulum-1.1.2.exe)** — a license key is required.
 
-SHA-256 (MukoStok-Kurulum-1.1.1.exe): `ef6d3b8d681656cb9b95c8d1768964e47f871b26fe3616338fc335bfe12b05d8`
+SHA-256 (MukoStok-Kurulum-1.1.2.exe): `a7d9461802cebc4936503e201b16a841494a6dabacacfb4fe31edb35bff67812`
